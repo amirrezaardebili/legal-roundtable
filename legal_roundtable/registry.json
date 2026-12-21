@@ -1,0 +1,163 @@
+{
+  "synthetic": {
+    "label": "Fictional training only",
+    "calendar": "Gregorian",
+    "hierarchy": "Fictional, never actual law",
+    "sources": [
+      {
+        "id": "fictional-gazette",
+        "host": "example.invalid",
+        "kind": [
+          "legislation",
+          "regulation",
+          "case"
+        ],
+        "primary": true
+      },
+      {
+        "id": "fictional-commentary",
+        "host": "example.invalid",
+        "kind": [
+          "secondary"
+        ],
+        "primary": false
+      }
+    ],
+    "synthetic": true
+  },
+  "iran": {
+    "label": "Iran (reference links only)",
+    "calendar": "Solar Hijri",
+    "hierarchy": "Not established; local lawyer must determine authority and binding weight",
+    "sources": [
+      {
+        "id": "dotic",
+        "host": "dotic.ir",
+        "kind": [
+          "legislation",
+          "regulation",
+          "case",
+          "treaty"
+        ],
+        "primary": true
+      },
+      {
+        "id": "rrk",
+        "host": "rrk.ir",
+        "kind": [
+          "legislation",
+          "regulation",
+          "case",
+          "treaty"
+        ],
+        "primary": true
+      },
+      {
+        "id": "qavanin",
+        "host": "qavanin.ir",
+        "kind": [
+          "legislation",
+          "regulation",
+          "case",
+          "treaty"
+        ],
+        "primary": true
+      }
+    ],
+    "synthetic": false
+  },
+  "eu": {
+    "label": "European Union",
+    "calendar": "Gregorian",
+    "hierarchy": "Forum-specific, to be verified by qualified reviewer",
+    "sources": [
+      {
+        "id": "eur-lex",
+        "host": "eur-lex.europa.eu",
+        "kind": [
+          "legislation",
+          "regulation",
+          "case",
+          "treaty"
+        ],
+        "primary": true
+      },
+      {
+        "id": "curia",
+        "host": "curia.europa.eu",
+        "kind": [
+          "case"
+        ],
+        "primary": true
+      }
+    ],
+    "synthetic": false
+  },
+  "uk-england-wales": {
+    "label": "England and Wales",
+    "calendar": "Gregorian",
+    "hierarchy": "Forum-specific; check court, appeal and later treatment",
+    "sources": [
+      {
+        "id": "uk-legislation",
+        "host": "legislation.gov.uk",
+        "kind": [
+          "legislation",
+          "regulation"
+        ],
+        "primary": true
+      },
+      {
+        "id": "uk-find-case-law",
+        "host": "caselaw.nationalarchives.gov.uk",
+        "kind": [
+          "case"
+        ],
+        "primary": true
+      }
+    ],
+    "synthetic": false
+  },
+  "us-federal": {
+    "label": "United States federal (not state law)",
+    "calendar": "Gregorian",
+    "hierarchy": "Forum-specific; check court hierarchy and later treatment",
+    "sources": [
+      {
+        "id": "govinfo",
+        "host": "govinfo.gov",
+        "kind": [
+          "legislation",
+          "case",
+          "regulation"
+        ],
+        "primary": true
+      },
+      {
+        "id": "federal-register",
+        "host": "federalregister.gov",
+        "kind": [
+          "regulation"
+        ],
+        "primary": true
+      },
+      {
+        "id": "us-supreme-court",
+        "host": "supremecourt.gov",
+        "kind": [
+          "case"
+        ],
+        "primary": true
+      },
+      {
+        "id": "us-code",
+        "host": "uscode.house.gov",
+        "kind": [
+          "legislation"
+        ],
+        "primary": true
+      }
+    ],
+    "synthetic": false
+  }
+}

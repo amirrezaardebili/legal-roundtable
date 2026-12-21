@@ -1,0 +1,68 @@
+{
+  "scope": {
+    "jurisdiction": "synthetic",
+    "forum": "Fictional Council",
+    "governing_law": "Fictional Code",
+    "as_of": "2025-01-01",
+    "event_date": "2024-12-01",
+    "calendar": "Gregorian",
+    "purpose": "litigation",
+    "audience": "lawyer",
+    "issue": "Synthetic litigation exercise",
+    "data_class": "synthetic"
+  },
+  "policy": {
+    "only": [
+      "legal_counterargument"
+    ],
+    "max_participants": 1
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "registry_source": "fictional-gazette",
+      "kind": "legislation",
+      "title": "Synthetic Code",
+      "url": "https://example.invalid/code",
+      "pinpoint": "SYNTHETIC section 4",
+      "published": "2024-01-01",
+      "valid_from": "2024-01-01",
+      "valid_until": null,
+      "checked_on": "2025-01-02",
+      "status": "unknown",
+      "review": "human_asserted",
+      "weight": "not_applicable",
+      "adverse": "not_applicable",
+      "excerpt": "SYNTHETIC: a fictional cancellation clause."
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "legal",
+      "text": "Fictional proposition",
+      "citations": [
+        {
+          "source": "s1",
+          "relation": "supports"
+        },
+        {
+          "source": "missing",
+          "relation": "contradicts"
+        }
+      ]
+    }
+  ],
+  "responses": [
+    {
+      "role": "legal_counterargument",
+      "stage": "independent",
+      "status": "received",
+      "text": "Synthetic example, not an independently executed response."
+    }
+  ],
+  "draft": {
+    "status": "draft",
+    "text": "DRAFT \u2014 fictional argument matrix, opposing position and evidence gap. Do not file."
+  }
+}

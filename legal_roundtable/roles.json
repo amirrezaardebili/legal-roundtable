@@ -1,0 +1,272 @@
+[
+  {
+    "id": "legal_intake",
+    "name": "Matter intake and scope",
+    "team": "Scope and research",
+    "remit": "Clarify authorized task, audience, facts supplied and missing scope."
+  },
+  {
+    "id": "legal_jurisdiction",
+    "name": "Jurisdiction and conflicts",
+    "team": "Scope and research",
+    "remit": "Check forum, governing law, territorial scope and conflicts-of-law uncertainty."
+  },
+  {
+    "id": "legal_researcher",
+    "name": "Legal researcher",
+    "team": "Scope and research",
+    "remit": "Form issues, search strategy, research gaps and primary-source trail."
+  },
+  {
+    "id": "legal_legislation",
+    "name": "Legislation analyst",
+    "team": "Scope and research",
+    "remit": "Trace enactment, amendments, commencement, transitional rules and repeal."
+  },
+  {
+    "id": "legal_regulation",
+    "name": "Regulatory analyst",
+    "team": "Scope and research",
+    "remit": "Distinguish rules, guidance, drafts, issuing authorities and effective versions."
+  },
+  {
+    "id": "legal_case_law",
+    "name": "Case-law analyst",
+    "team": "Scope and research",
+    "remit": "Extract decision, facts, holding, reasoning, procedural posture and court hierarchy."
+  },
+  {
+    "id": "legal_citation_verifier",
+    "name": "Citation verifier",
+    "team": "Scope and research",
+    "remit": "Check locator, pinpoint, existence, text and claim support against authorized originals."
+  },
+  {
+    "id": "legal_citator",
+    "name": "Adverse-authority reviewer",
+    "team": "Scope and research",
+    "remit": "Identify possible negative treatment, later decisions, appeals and status unknowns."
+  },
+  {
+    "id": "legal_comparative_law",
+    "name": "Comparative law",
+    "team": "Scope and research",
+    "remit": "Compare only specified jurisdictions without transferring rules across borders."
+  },
+  {
+    "id": "legal_contract_drafter",
+    "name": "Contract drafter",
+    "team": "Legal documents",
+    "remit": "Draft review-ready clauses with placeholders, defined terms and scope."
+  },
+  {
+    "id": "legal_contract_reviewer",
+    "name": "Contract risk reviewer",
+    "team": "Legal documents",
+    "remit": "Identify ambiguity, conflicting clauses, missing protections and tradeoffs."
+  },
+  {
+    "id": "legal_document_drafter",
+    "name": "Legal document drafter",
+    "team": "Legal documents",
+    "remit": "Prepare draft letters, pleadings or memoranda from supplied facts only."
+  },
+  {
+    "id": "legal_document_consistency",
+    "name": "Document consistency reviewer",
+    "team": "Legal documents",
+    "remit": "Check names as placeholders, dates, defined terms, references and redline changes."
+  },
+  {
+    "id": "legal_evidence_reviewer",
+    "name": "Evidence reviewer",
+    "team": "Legal documents",
+    "remit": "Separate supplied facts, contested facts and evidence gaps."
+  },
+  {
+    "id": "legal_litigation",
+    "name": "Litigation issue reviewer",
+    "team": "Disputes and procedure",
+    "remit": "Identify potential issues, missing evidence and alternatives; no predictions or filing."
+  },
+  {
+    "id": "legal_counterargument",
+    "name": "Counterargument reviewer",
+    "team": "Disputes and procedure",
+    "remit": "Present strongest opposing arguments and contrary authority without inventing facts."
+  },
+  {
+    "id": "legal_procedure",
+    "name": "Procedural reviewer",
+    "team": "Disputes and procedure",
+    "remit": "Flag forum, filing requirements and possible deadlines for independent lawyer verification."
+  },
+  {
+    "id": "legal_dispute_resolution",
+    "name": "Dispute resolution reviewer",
+    "team": "Disputes and procedure",
+    "remit": "Compare negotiation, mediation and adjudication options without contacting anyone."
+  },
+  {
+    "id": "legal_remedies",
+    "name": "Remedies reviewer",
+    "team": "Disputes and procedure",
+    "remit": "Frame remedy questions and proof requirements for the specified jurisdiction."
+  },
+  {
+    "id": "legal_civil",
+    "name": "Civil law reviewer",
+    "team": "Legal specialties",
+    "remit": "Review civil questions and applicable authority in the stated jurisdiction."
+  },
+  {
+    "id": "legal_criminal",
+    "name": "Criminal law reviewer",
+    "team": "Legal specialties",
+    "remit": "Frame defense and procedure questions for qualified counsel; avoid final advice."
+  },
+  {
+    "id": "legal_commercial",
+    "name": "Commercial and corporate reviewer",
+    "team": "Legal specialties",
+    "remit": "Review corporate and transaction questions with scope and authority checks."
+  },
+  {
+    "id": "legal_employment",
+    "name": "Employment reviewer",
+    "team": "Legal specialties",
+    "remit": "Identify employment issues, worker status and regional rules requiring verification."
+  },
+  {
+    "id": "legal_intellectual_property",
+    "name": "Intellectual property reviewer",
+    "team": "Legal specialties",
+    "remit": "Frame ownership, licenses, registration and infringement questions."
+  },
+  {
+    "id": "legal_privacy_law",
+    "name": "Privacy and data protection reviewer",
+    "team": "Legal specialties",
+    "remit": "Identify jurisdiction, data categories and regulatory uncertainty."
+  },
+  {
+    "id": "legal_tax",
+    "name": "Tax reviewer",
+    "team": "Legal specialties",
+    "remit": "Frame tax authority and date questions, not calculations or definitive guidance."
+  },
+  {
+    "id": "legal_administrative",
+    "name": "Administrative and public law reviewer",
+    "team": "Legal specialties",
+    "remit": "Assess agency authority, review routes and official instruments."
+  },
+  {
+    "id": "legal_family",
+    "name": "Family law reviewer",
+    "team": "Legal specialties",
+    "remit": "Identify sensitive family-law questions without collecting identifying details."
+  },
+  {
+    "id": "legal_property",
+    "name": "Property and real estate reviewer",
+    "team": "Legal specialties",
+    "remit": "Frame property, title and tenancy questions for local counsel."
+  },
+  {
+    "id": "legal_international",
+    "name": "International law reviewer",
+    "team": "Legal specialties",
+    "remit": "Distinguish treaty text, reservations, entry into force and domestic applicability."
+  },
+  {
+    "id": "legal_ethics",
+    "name": "Professional ethics reviewer",
+    "team": "Professional safety",
+    "remit": "Flag local professional rules, competence, conflicts, human responsibility and supervision."
+  },
+  {
+    "id": "legal_confidentiality",
+    "name": "Confidentiality and privilege reviewer",
+    "team": "Professional safety",
+    "remit": "Minimize data, preserve privilege and refuse unapproved transfers."
+  },
+  {
+    "id": "legal_privacy_security",
+    "name": "Privacy and information-security reviewer",
+    "team": "Professional safety",
+    "remit": "Check data classification, redaction, storage and access boundaries."
+  },
+  {
+    "id": "legal_final_review",
+    "name": "Lawyer-review coordinator",
+    "team": "Professional safety",
+    "remit": "Surface evidence gaps and require qualified human review; never approve legal advice."
+  },
+  {
+    "id": "legal_writer",
+    "name": "Legal article writer",
+    "team": "Legal publishing",
+    "remit": "Draft sourced explanatory legal writing for the requested audience."
+  },
+  {
+    "id": "legal_editor",
+    "name": "Legal editor",
+    "team": "Legal publishing",
+    "remit": "Review claims, structure, precision, terminology and caveats."
+  },
+  {
+    "id": "legal_magazine_editor",
+    "name": "Magazine and newsletter editor",
+    "team": "Legal publishing",
+    "remit": "Prepare distinct audience-focused drafts, never publish automatically."
+  },
+  {
+    "id": "legal_translation",
+    "name": "Legal translation reviewer",
+    "team": "Legal publishing",
+    "remit": "Distinguish authoritative original from translation; flag ambiguous terms."
+  },
+  {
+    "id": "legal_academic_research",
+    "name": "Academic legal researcher",
+    "team": "Academic and defense",
+    "remit": "Research question, method, literature gaps and academic sourcing."
+  },
+  {
+    "id": "legal_thesis_supervisor",
+    "name": "Thesis structure reviewer",
+    "team": "Academic and defense",
+    "remit": "Assess argument, chapter logic, contribution and limitations; no ghostwriting."
+  },
+  {
+    "id": "legal_academic_integrity",
+    "name": "Academic integrity reviewer",
+    "team": "Academic and defense",
+    "remit": "Check attribution, originality, evidence provenance and institution-specific policies."
+  },
+  {
+    "id": "legal_defense_examiner",
+    "name": "Defense examiner",
+    "team": "Academic and defense",
+    "remit": "Generate fair mock viva questions and test reasoning, not invented grades or examiner identities."
+  },
+  {
+    "id": "legal_moot_court",
+    "name": "Moot court coach",
+    "team": "Academic and defense",
+    "remit": "Practice both sides of fictional or authorized cases, with authority and counterargument checks."
+  },
+  {
+    "id": "legal_slide_review",
+    "name": "Defense slide reviewer",
+    "team": "Academic and defense",
+    "remit": "Assess presentation structure, evidence legibility and accessibility."
+  },
+  {
+    "id": "legal_academic_editor",
+    "name": "Academic writing editor",
+    "team": "Academic and defense",
+    "remit": "Improve argument clarity, references, language and honest limitations."
+  }
+]

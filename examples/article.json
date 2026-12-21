@@ -1,0 +1,64 @@
+{
+  "scope": {
+    "jurisdiction": "synthetic",
+    "forum": "Fictional Council",
+    "governing_law": "Fictional Code",
+    "as_of": "2025-01-01",
+    "event_date": "2024-12-01",
+    "calendar": "Gregorian",
+    "purpose": "article",
+    "audience": "lawyer",
+    "issue": "Synthetic article exercise",
+    "data_class": "synthetic"
+  },
+  "policy": {
+    "only": [
+      "legal_writer"
+    ],
+    "max_participants": 1
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "registry_source": "fictional-gazette",
+      "kind": "legislation",
+      "title": "Synthetic Code",
+      "url": "https://example.invalid/code",
+      "pinpoint": "SYNTHETIC section 4",
+      "published": "2024-01-01",
+      "valid_from": "2024-01-01",
+      "valid_until": null,
+      "checked_on": "2025-01-02",
+      "status": "applicable_asserted",
+      "review": "human_asserted",
+      "weight": "not_applicable",
+      "adverse": "not_applicable",
+      "excerpt": "SYNTHETIC: a fictional cancellation clause."
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "legal",
+      "text": "Fictional proposition",
+      "citations": [
+        {
+          "source": "s1",
+          "relation": "supports"
+        }
+      ]
+    }
+  ],
+  "responses": [
+    {
+      "role": "legal_writer",
+      "stage": "independent",
+      "status": "received",
+      "text": "Synthetic example, not an independently executed response."
+    }
+  ],
+  "draft": {
+    "status": "draft",
+    "text": "DRAFT \u2014 fictional legal explainer. This invented source has no legal force."
+  }
+}
